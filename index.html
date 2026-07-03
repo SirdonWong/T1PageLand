@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Landing page profesional de Eduardo Rene Gamboa Wong, psicólogo especialista en psicometría, Teoría de Respuesta al Ítem (TRI) y validación de pruebas psicológicas en RStudio.">
+    <title>Eduardo Rene Gamboa Wong | Especialista en Psicometría y Modelos TRI en RStudio</title>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- 1. FIXED HEADER -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo" aria-label="Volver al inicio">
+                <!-- SVG Icon: Item characteristic curve concept -->
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="16" cy="16" r="15" stroke="#0F172A" stroke-width="2"/>
+                    <path d="M7 23C7 23 11 23 13 19C15 15 17 9 20 9C23 9 25 9 25 9" stroke="#75C3FF" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="13" cy="19" r="3" fill="#0F172A"/>
+                    <circle cx="20" cy="9" r="3" fill="#0F172A"/>
+                </svg>
+                <div class="logo-text">
+                    Eduardo Rene Gamboa Wong
+                    <span style="display: block;">Psicometría y TRI</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#" class="nav-link active">Inicio</a></li>
+                <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#por-que" class="nav-link">Elegirme</a></li>
+                <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+
+            <div class="header-actions">
+                <a href="#contacto" class="btn btn-outline" style="padding: 8px 20px; font-size: 0.85rem;">Agendar Asesoría</a>
+                <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menú" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. HERO SECTION -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="hero-tag">Métricas conductuales avanzadas</div>
+                    <h1 class="hero-title">Decodifica el Comportamiento Humano con <mark>Rigor Psicométrico</mark> y Modelos TRI</h1>
+                    <p class="hero-subtitle">Diseño, validación y calibración de reactivos y pruebas psicológicas en RStudio. Aportamos precisión matemática y validez científica a tus proyectos de investigación y evaluación.</p>
+                    <div class="hero-buttons">
+                        <a href="#contacto" class="btn btn-primary">Iniciar Cotización</a>
+                        <a href="#servicios" class="btn btn-outline">Ver Servicios</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-card">
+                        <div class="hero-chart-header">
+                            <span class="hero-chart-title">Curva de Información del Ítem (TRI)</span>
+                            <div class="hero-chart-legend">
+                                <span class="legend-item"><span class="legend-dot legend-blue"></span>Reactivo A</span>
+                                <span class="legend-item"><span class="legend-dot legend-gray"></span>Reactivo B</span>
+                            </div>
+                        </div>
+                        <!-- SVG Curve Graphic -->
+                        <svg viewBox="0 0 400 240" fill="none" xmlns="http://www.w3.org/2000/svg" class="svg-chart">
+                            <!-- Coordinate Axes -->
+                            <line x1="40" y1="200" x2="360" y2="200" stroke="#CBD5E1" stroke-width="2"/>
+                            <line x1="40" y1="20" x2="40" y2="200" stroke="#CBD5E1" stroke-width="2"/>
+                            
+                            <!-- Graph Labels -->
+                            <text x="40" y="215" fill="#94A3B8" font-size="10" text-anchor="middle">-3.0</text>
+                            <text x="120" y="215" fill="#94A3B8" font-size="10" text-anchor="middle">-1.5</text>
+                            <text x="200" y="215" fill="#94A3B8" font-size="10" text-anchor="middle">0.0</text>
+                            <text x="280" y="215" fill="#94A3B8" font-size="10" text-anchor="middle">+1.5</text>
+                            <text x="360" y="215" fill="#94A3B8" font-size="10" text-anchor="middle">+3.0</text>
+                            <text x="200" y="235" fill="#64748B" font-size="11" font-weight="600" text-anchor="middle">Habilidad del Sujeto (θ)</text>
+                            
+                            <text x="30" y="200" fill="#94A3B8" font-size="10" text-anchor="end">0.0</text>
+                            <text x="30" y="110" fill="#94A3B8" font-size="10" text-anchor="end">0.5</text>
+                            <text x="30" y="30" fill="#94A3B8" font-size="10" text-anchor="end">1.0</text>
+                            <text x="12" y="115" fill="#64748B" font-size="10" font-weight="600" text-anchor="middle" transform="rotate(-90 12 115)">Probabilidad P(θ)</text>
+
+                            <!-- Background Grid Lines -->
+                            <line x1="40" y1="110" x2="360" y2="110" stroke="#F1F5F9" stroke-dasharray="4"/>
+                            <line x1="40" y1="30" x2="360" y2="30" stroke="#F1F5F9" stroke-dasharray="4"/>
+                            <line x1="200" y1="20" x2="200" y2="200" stroke="#F1F5F9" stroke-dasharray="4"/>
+
+                            <!-- Curves -->
+                            <!-- Item A (Steep S-Curve, High discrimination) -->
+                            <path class="chart-curve" d="M 40 195 C 140 195, 160 30, 360 30" stroke="#75C3FF" stroke-width="4" stroke-linecap="round"/>
+                            <!-- Item B (Flatter S-Curve, Lower discrimination) -->
+                            <path class="chart-curve" d="M 40 170 C 130 170, 270 60, 360 60" stroke="#CBD5E1" stroke-width="2.5" stroke-dasharray="6,4" stroke-linecap="round"/>
+                            
+                            <!-- Highlights / Data Points -->
+                            <circle class="chart-point" cx="200" cy="112.5" r="5" fill="#0F172A"/>
+                            <circle class="chart-point" cx="200" cy="112.5" r="9" stroke="#0F172A" stroke-width="1.5"/>
+                            <text class="chart-point" x="215" y="116" fill="#0F172A" font-size="10" font-weight="bold">Índice Dificultad (b)</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SOBRE MÍ SECTION -->
+        <section class="sobre-mi" id="sobre-mi">
+            <div class="container sobre-mi-grid">
+                <div class="sobre-mi-visual">
+                    <div class="avatar-wrapper">
+                        <div class="avatar-placeholder">
+                            <span class="avatar-label">Eduardo Rene Gamboa Wong</span>
+                            <!-- SVG Silhouette y Design elements representing professional profile -->
+                            <svg class="avatar-outline" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Background circles decorative -->
+                                <circle cx="100" cy="90" r="60" fill="#75C3FF" opacity="0.25"/>
+                                <circle cx="60" cy="130" r="30" fill="#75C3FF" opacity="0.15"/>
+                                <!-- User Head Silhouette -->
+                                <path d="M100 130C122.091 130 140 112.091 140 90C140 67.9086 122.091 50 100 50C77.9086 50 60 67.9086 60 90C60 112.091 77.9086 130 100 130Z" fill="#0F172A"/>
+                                <!-- Shoulders Silhouette -->
+                                <path d="M100 145C60.2975 145 28 174.225 20 210H180C172 174.225 139.703 145 100 145Z" fill="#0F172A"/>
+                            </svg>
+                            <!-- Decorative code label on placeholder -->
+                            <div style="position: absolute; bottom: 20px; font-family: monospace; font-size: 0.8rem; background-color: rgba(255,255,255,0.9); padding: 6px 12px; border-radius: 4px; border: 1px solid var(--color-border); color: var(--color-text-muted);">
+                                RStudio: library(psych)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sobre-mi-content">
+                    <h2>Eduardo Rene Gamboa Wong</h2>
+                    <p class="sobre-mi-subtitle">Psicólogo y Especialista en Medición Psicométrica Aplicada</p>
+                    <p class="sobre-mi-text">Mi trayectoria profesional combina la comprensión profunda de la conducta humana con el rigor cuantitativo de la estadística aplicada. Me especializo en el desarrollo y validación de instrumentos de medición utilizando la Teoría de Respuesta al Ítem (TRI) en RStudio, superando las limitaciones del análisis clásico para ofrecer métricas precisas, libres de sesgo y adaptables.</p>
+                    <p class="sobre-mi-text">Entiendo que cada reactivo de un test es una ventana al comportamiento. Por ello, mi enfoque metodológico no solo busca la consistencia matemática, sino también asegurar la calidez, ética y relevancia práctica de cada prueba para investigadores, corporativos y centros de evaluación.</p>
+                    
+                    <div class="sobre-mi-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">80<span>+</span></div>
+                            <div class="stat-label">Reactivos Modelados</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">40<span>+</span></div>
+                            <div class="stat-label">Proyectos Validados</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100<span>%</span></div>
+                            <div class="stat-label">Código Reproducible</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SERVICIOS -->
+        <section class="servicios" id="servicios">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Servicios Metodológicos Especializados</h2>
+                    <p>Consultoría y desarrollo psicométrico avanzado con rigor estadístico y enfoque adaptado a tus necesidades científicas.</p>
+                </div>
+                
+                <div class="servicios-grid">
+                    <!-- Service 1 -->
+                    <div class="servicio-card">
+                        <div class="servicio-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <h3>Asesoría de Proyectos</h3>
+                        <p>Dirección metodológica y diseño experimental para validar test de comportamiento y encuestas complejas, asegurando la validez de constructo desde el planteamiento inicial.</p>
+                        
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="servicio-card">
+                        <div class="servicio-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10"/><path d="M18 22l4-4-4-4"/><path d="M22 18H14"/><path d="M6 8h10"/><path d="M6 12h6"/><path d="M6 16h4"/></svg>
+                        </div>
+                        <h3>Creación de Pruebas TRI</h3>
+                        <p>Diseño y calibración de instrumentos de medición en RStudio bajo modelos de Teoría de Respuesta al Ítem (Rasch, 2PL, 3PL). Estimación precisa de parámetros de ítems.</p>
+                        
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="servicio-card">
+                        <div class="servicio-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+                        </div>
+                        <h3>Análisis Factorial Exploratorio</h3>
+                        <p>Estudios de estructura factorial (AFE y AFC) en RStudio para evaluar la dimensionalidad teórica del test, depurar ítems no representativos y optimizar la consistencia interna.</p>
+                        
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="servicio-card featured">
+                        <div class="servicio-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <h3>Asesoría a Estudiantes</h3>
+                        <p>Mentoría metodológica sin costo enfocada en el diseño de su tesis o proyectos de grado. Sesión máxima de 15 minutos disponible los jueves de 8:00 PM a 9:00 PM.</p>
+
+                    </div>
+                </div>
+                <div class="servicios-cta">
+                    <a href="#contacto" class="btn btn-primary">Contacto</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. POR QUÉ ELEGIRME / BENEFICIOS -->
+        <section class="beneficios" id="por-que">
+            <div class="container beneficios-grid">
+                <div class="beneficios-content">
+                    <div class="section-header" style="text-align: left; margin-bottom: 40px; max-width: 100%;">
+                        <h2>¿Por qué confiar tu proyecto de medición en mi metodología?</h2>
+                        <p>Establezco un puente entre los modelos matemáticos complejos y el rigor de la psicología experimental para garantizar la exactitud de tus escalas.</p>
+                    </div>
+
+                    <div class="beneficios-list">
+                        <!-- Benefit 1 -->
+                        <div class="beneficio-item">
+                            <div class="beneficio-check">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <div>
+                                <h3>Scripts Reproducibles en RStudio</h3>
+                                <p>Todos los análisis, calibraciones e índices estadísticos se entregan estructurados en un script transparente de RStudio para asegurar la validez metodológica ante comités evaluadores.</p>
+                            </div>
+                        </div>
+
+                        <!-- Benefit 2 -->
+                        <div class="beneficio-item">
+                            <div class="beneficio-check">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <div>
+                                <h3>Modelado TRI de Precisión</h3>
+                                <p>Superamos el análisis clásico de test (TCT). La calibración basada en TRI permite evaluar rasgos latentes de forma independiente de la muestra de calibración, optimizando los recursos del test.</p>
+                            </div>
+                        </div>
+
+                        <!-- Benefit 3 -->
+                        <div class="beneficio-item">
+                            <div class="beneficio-check">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <div>
+                                <h3>Cumplimiento de Estándares Internacionales</h3>
+                                <p>Alineo todo proceso psicométrico con las directrices vigentes de la APA, AERA y NCME, facilitando la viabilidad de publicación en revistas indexadas de alto impacto.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="beneficios-visual">
+                    <div class="code-window-header">
+                        <div class="code-dot red"></div>
+                        <div class="code-dot yellow"></div>
+                        <div class="code-dot green"></div>
+                        <span style="font-family: var(--font-title); font-size: 0.75rem; color: var(--color-text-light); margin-left: auto;">analisis_tri.R</span>
+                    </div>
+                    <div class="code-content"><span class="code-comment"># Calibración Psicométrica de Reactivos en R</span>
+<span class="code-keyword">library</span>(mirt)
+
+<span class="code-comment"># Ajustar modelo de Teoría de Respuesta al Ítem (2PL)</span>
+modelo_tri <- <span class="code-keyword">mirt</span>(data = respuestas_test, 
+                   model = <span class="code-string">1</span>, 
+                   itemtype = <span class="code-string">"2PL"</span>)
+
+<span class="code-comment"># Evaluar índices de ajuste y parámetros IRT</span>
+parametros <- <span class="code-keyword">coef</span>(modelo_tri, 
+                   IRTpars = <span class="code-keyword">TRUE</span>, 
+                   simplify = <span class="code-keyword">TRUE</span>)
+
+<span class="code-comment"># Graficar curva de información del reactivo</span>
+<span class="code-keyword">plot</span>(modelo_tri, type = <span class="code-string">"info"</span>)</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. TESTIMONIOS -->
+        <section class="testimonios" id="testimonios">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Investigadores y Centros de Evaluación</h2>
+                    <p>Experiencias de validación metodológica y desarrollo de test utilizando modelamiento cuantitativo avanzado.</p>
+                </div>
+
+                <div class="testimonios-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonio-card">
+                        <span class="testimonio-tag">[Testimonio de ejemplo - Reemplazar]</span>
+                        <p class="testimonio-text">"La asistencia de Eduardo Gamboa en la depuración factorial de nuestra escala de comportamiento social fue impecable. Logramos un análisis reproducible en R que fortaleció la publicación final en la revista."</p>
+                        <div class="testimonio-author">
+                            <div class="author-avatar-stub">MS</div>
+                            <div class="author-info">
+                                <h4>Dr. Martín Silva</h4>
+                                <p>Investigador Principal en Psicología Social</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonio-card">
+                        <span class="testimonio-tag">[Testimonio de ejemplo - Reemplazar]</span>
+                        <p class="testimonio-text">"El soporte en RStudio para la calibración del modelo TRI redujo a la mitad el número de ítems ineficientes de nuestra prueba de aptitudes. La atención profesional y rigor técnico son excepcionales."</p>
+                        <div class="testimonio-author">
+                            <div class="author-avatar-stub">CF</div>
+                            <div class="author-info">
+                                <h4>Dra. Carolina Fuentes</h4>
+                                <p>Coordinadora de Evaluación Educativa</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CONTACTO Y FORMULARIO -->
+        <section class="contacto" id="contacto">
+            <div class="container contacto-grid">
+                <div class="contacto-info">
+                    <div class="contacto-info-content">
+                        <h2>Iniciemos la Validación de tu Prueba</h2>
+                        <p>Escríbeme para evaluar los alcances de tu proyecto psicométrico, solicitar cotización o agendar una llamada metodológica preliminar.</p>
+                    </div>
+
+                    <div class="contacto-cards-stack">
+                        <!-- Contact Email Card -->
+                        <div class="contacto-item-card">
+                            <div class="contacto-item-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div class="contacto-item-details">
+                                <h4>Investigadores / Institutos</h4>
+                                <a href="mailto:A21203227@alumnos.uady.mx">A21203227@alumnos.uady.mx</a>
+                            </div>
+                        </div>
+
+                        <!-- Contact WhatsApp Card -->
+                        <div class="contacto-item-card">
+                            <div class="contacto-item-icon" style="background-color: rgba(37, 211, 102, 0.1); color: #25D366;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            </div>
+                            <div class="contacto-item-details">
+                                <h4>Estudiantes (Canal Directo)</h4>
+                                <a href="https://wa.me/99996103754" target="_blank" rel="noopener">WhatsApp: 99996103754</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Students CTA WhatsApp Button directly below cards -->
+                    <a href="https://wa.me/99996103754" target="_blank" rel="noopener" class="btn btn-whatsapp" style="align-self: flex-start; padding: 14px 28px;">
+                        <!-- SVG Inline WhatsApp Logo -->
+                        <svg width="20" height="20" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+                        </svg>
+                        Estudiantes por WhatsApp
+                    </a>
+                </div>
+
+                <div class="contacto-card-form">
+                    <!-- Form Submission success feedback -->
+                    <div class="form-feedback" id="formSuccess">
+                        ¡Mensaje de cotización registrado! Me pondré en contacto contigo a la brevedad.
+                    </div>
+                    
+                    <form id="contactoForm" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo / Institución</label>
+                            <input type="text" id="name" name="name" class="form-control" placeholder="Ej. Dra. María González" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Correo Electrónico de Contacto</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="Ej. m.gonzalez@centro.org" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Alcance del Proyecto / Reactivos a Validar</label>
+                            <textarea id="message" name="message" class="form-control" placeholder="Describe brevemente la cantidad de reactivos, naturaleza de la prueba conductual y si requiere análisis factorial u optimización TRI..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary form-submit-btn">Enviar Mensaje de Contacto</button>
+                    </form>
+                </div>
+                <div class="servicios-cta">
+                    <a href="#contacto" class="btn btn-primary">Contacto</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 8. FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-logo-container">
+                    <a href="#" class="logo" style="margin-bottom: 8px;">
+                        <svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="16" cy="16" r="15" stroke="#FFFFFF" stroke-width="2"/>
+                            <path d="M7 23C7 23 11 23 13 19C15 15 17 9 20 9C23 9 25 9 25 9" stroke="#75C3FF" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                        <div class="logo-text" style="color: white;">Eduardo Rene Gamboa Wong</div>
+                    </a>
+                    <p class="footer-desc">Validación de pruebas y modelamiento cuantitativo avanzado de comportamiento en RStudio.</p>
+                </div>
+
+                <!-- Social media icons SVG Inline -->
+                <div class="social-links">
+                    <a href="https://github.com" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Eduardo Rene Gamboa Wong. Todos los derechos reservados. Contacto: A21203227@alumnos.uady.mx</p>
+                <ul class="footer-nav">
+                    <li><a href="#" class="footer-nav-link">Inicio</a></li>
+                    <li><a href="#sobre-mi" class="footer-nav-link">Sobre Mí</a></li>
+                    <li><a href="#servicios" class="footer-nav-link">Servicios</a></li>
+                    <li><a href="#contacto" class="footer-nav-link">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Vanilla Javascript Logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- HEADER SCROLL EFFECT ---
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 20) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+
+            // --- MOBILE HAMBURGER MENU ---
+            const hamburgerBtn = document.getElementById('hamburgerBtn');
+            const navMenu = document.getElementById('navMenu');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            const toggleMenu = () => {
+                const isExpanded = hamburgerBtn.getAttribute('aria-expanded') === 'true';
+                hamburgerBtn.setAttribute('aria-expanded', !isExpanded);
+                hamburgerBtn.classList.toggle('active');
+                navMenu.classList.toggle('active');
+                document.body.style.overflow = isExpanded ? 'auto' : 'hidden'; // Lock body scroll on open
+            };
+
+            hamburgerBtn.addEventListener('click', toggleMenu);
+
+            // Close menu on link click
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (navMenu.classList.contains('active')) {
+                        toggleMenu();
+                    }
+                });
+            });
+
+            // --- SMOOTH SCROLL & ACTIVE LINK STATE ---
+            const sections = document.querySelectorAll('section[id]');
+            
+            const handleActiveNav = () => {
+                const scrollY = window.pageYOffset;
+
+                sections.forEach(current => {
+                    const sectionHeight = current.offsetHeight;
+                    const sectionTop = current.offsetTop - 100; // Adjusted for sticky header
+                    const sectionId = current.getAttribute('id');
+                    
+                    if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                        document.querySelector(`.nav-menu a[href*=${sectionId}]`)?.classList.add('active');
+                    } else {
+                        document.querySelector(`.nav-menu a[href*=${sectionId}]`)?.classList.remove('active');
+                    }
+                });
+
+                // Top/Hero edge case
+                if (scrollY < 100) {
+                    navLinks.forEach(link => link.classList.remove('active'));
+                    navLinks[0].classList.add('active');
+                }
+            };
+
+            window.addEventListener('scroll', handleActiveNav);
+
+            // --- FICTIVE FORM SUBMIT HANDLER ---
+            const contactoForm = document.getElementById('contactoForm');
+            const formSuccess = document.getElementById('formSuccess');
+
+            contactoForm.addEventListener('submit', (e) => {
+                e.preventDefault(); // Prevent standard page reload
+
+                // Perform basic inputs validation
+                const nameVal = document.getElementById('name').value.trim();
+                const emailVal = document.getElementById('email').value.trim();
+                const messageVal = document.getElementById('message').value.trim();
+
+                if (nameVal && emailVal && messageVal) {
+                    // Show custom success message
+                    formSuccess.style.display = 'block';
+                    formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    
+                    // Reset fields
+                    contactoForm.reset();
+
+                    // Optional: hide success message after 5 seconds
+                    setTimeout(() => {
+                        formSuccess.style.display = 'none';
+                    }, 5000);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
