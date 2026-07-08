@@ -611,6 +611,7 @@ header.scrolled {
     border-radius: var(--border-radius-md);
     padding: 40px;
     box-shadow: var(--color-shadow-md);
+    min-width: 0;
 }
 .code-window-header {
     display: flex;
@@ -635,6 +636,7 @@ header.scrolled {
     overflow-x: auto;
     line-height: 1.5;
     padding-top: 10px;
+    width: 100%;
 }
 .code-keyword { color: #2563eb; font-weight: 600; }
 .code-string { color: #0891b2; }
@@ -1032,6 +1034,12 @@ footer {
     .contacto-card-form {
         padding: 30px 20px;
     }
+    .beneficios-visual {
+        padding: 30px 20px;
+    }
+    .testimonios-grid {
+        grid-template-columns: 1fr;
+    }
 }
 @media (max-width: 480px) {
     .container {
@@ -1049,6 +1057,9 @@ footer {
     .avatar-wrapper {
         width: 280px;
         height: 330px;
+    }
+    .beneficios-visual {
+        padding: 24px 16px;
     }
 }
 
