@@ -405,35 +405,11 @@ header.scrolled {
     align-items: center;
     justify-content: center;
 }
-.avatar-placeholder {
+.avatar-image {
     width: 100%;
     height: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: flex-end;
-    background: linear-gradient(180deg, rgba(117, 195, 255, 0.05) 0%, rgba(117, 195, 255, 0.15) 100%);
-    position: relative;
-}
-.avatar-outline {
-    position: absolute;
-    bottom: 0;
-    width: 220px;
-    height: auto;
-    fill: #cbd5e1;
-}
-.avatar-label {
-    position: absolute;
-    top: 24px;
-    left: 24px;
-    background-color: var(--color-text-main);
-    color: var(--color-bg-white);
-    padding: 6px 12px;
-    font-size: 0.75rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    border-radius: 4px;
+    object-fit: cover;
+    display: block;
 }
 .sobre-mi-content h2 {
     font-size: 2.25rem;
@@ -1028,8 +1004,14 @@ footer {
         font-size: 2.25rem;
     }
     .sobre-mi-stats {
-        grid-template-columns: 1fr;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
         gap: 24px;
+    }
+    .stat-item {
+        flex: 1 1 120px;
+        text-align: center;
     }
     .contacto-card-form {
         padding: 30px 20px;
